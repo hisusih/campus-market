@@ -111,22 +111,36 @@ MySQL 数据库
 
 ## 五、项目目录结构
 
-```text
-src/main/java/com/example/demo/
-├── common/          统一响应与分页封装
-├── config/          系统配置
-├── controller/      接口控制层
-├── dto/             请求数据传输对象
-├── entity/          数据库实体类
-├── interceptor/     JWT 拦截器
-├── mapper/          数据持久层
-├── service/         业务逻辑层
-├── util/            工具类
-├── vo/              响应数据对象
-└── DemoApplication.java
+## 五、项目目录结构
 
-src/main/resources/
-└── application.yml  项目配置文件（或 application.properties）
+```text
+campus-market/
+├── .mvn/                          Maven Wrapper 配置
+├── sql/
+│   └── campus_market.sql          数据库初始化脚本
+├── src/
+│   ├── main/
+│   │   ├── java/com/example/demo/
+│   │   │   ├── common/            统一响应与分页封装
+│   │   │   ├── config/            系统配置
+│   │   │   ├── controller/        接口控制层
+│   │   │   ├── dto/               请求数据传输对象
+│   │   │   ├── entity/            数据库实体类
+│   │   │   ├── interceptor/       JWT 身份认证拦截器
+│   │   │   ├── mapper/            数据持久层
+│   │   │   ├── service/           业务逻辑层
+│   │   │   ├── util/              工具类
+│   │   │   ├── vo/                响应数据对象
+│   │   │   └── DemoApplication.java
+│   │   └── resources/
+│   │       └── application.properties
+│   └── test/                      测试代码目录
+├── .gitattributes                 Git 文件属性配置
+├── .gitignore                     Git 文件忽略规则
+├── mvnw                           Linux/macOS Maven 启动脚本
+├── mvnw.cmd                       Windows Maven 启动脚本
+├── pom.xml                        Maven 依赖与构建配置
+└── README.md                      项目说明文档
 ```
 
 ## 六、数据库设计
